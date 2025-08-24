@@ -93,14 +93,14 @@ src/
 ## 🛠 Available Scripts
 
 In the project directory, you can run:
-```
-npm start ``` → Runs the app in development mode.
-```
-npm test ``` → Launches the test runner.
-```
-npm run build ``` → Builds the app for production.
-```
-npm run eject ``` → Exposes configurations (irreversible).
+
+`npm start` → Runs the app in development mode.
+
+`npm test` → Launches the test runner.
+
+`npm run build` → Builds the app for production.
+
+`npm run eject` → Exposes configurations (irreversible).
 
 ## 🔗 Resources
 
